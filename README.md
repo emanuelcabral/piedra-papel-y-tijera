@@ -49,18 +49,6 @@ Este proyecto utiliza:
 
 ---
 
-## 💡 Mejoras posibles
-
-Aquí algunas ideas para mejorar este proyecto:
-
-- 🤖 **IA avanzada** para modo Computer (por ejemplo con algoritmo Minimax)  
-- 🎨 **Animaciones para jugadas y resultados**  
-- 🏆 **Marcador de victorias acumulado**  
-- 📱 **Diseño responsive para móviles y tablets**  
-- ✨ **Animaciones y efectos visuales al ganar**
-
----
-
 ## 📝 Licencia
 
 Este proyecto es **libre para uso educativo y portafolio personal**.
